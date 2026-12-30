@@ -93,7 +93,7 @@ Questions:
   - *his last cylc-flow "curve ball" is test battery use of a simple
     Docker-based remote host.*
   - *tests passing on OSX/BSD now - let's make it official... once we've fixed
-    test issues currently affecting Linux (and the the FQDN problems)*
+    test issues currently affecting Linux (and the FQDN problems)*
 
 ## Next Meeting?
 

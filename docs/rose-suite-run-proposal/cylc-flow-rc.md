@@ -33,7 +33,7 @@ configurations.
 
 ## specification for `cylc-flow.rc`
 
-### 1. Top level sections to come from from `suite.rc`
+### 1. Top level sections to come from `suite.rc`
 
 The new file will be based on `suite.rc` and so items in the new file
 will be the same as in `suite.rc` unless explicitly stated.

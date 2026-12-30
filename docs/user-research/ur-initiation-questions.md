@@ -198,7 +198,7 @@ Shorthands used throughout:
     (what log or table, etc.) they tend to view & for what reason & at what
     points they open a new tab ...
   * How they *interact* with C&R when GUIs are open i.e. when there is a choice,
-    whether they use the the GUI controls & widgets, or use a command, &/or
+    whether they use the GUI controls & widgets, or use a command, &/or
     interact directly with the relevant configuration text file.
   * *Devices*: which kinds they would like to be able to view the C&R UIs on
     (looking to find out if they might like a mobile/tablet version without
@@ -222,7 +222,7 @@ Shorthands used throughout:
   * If internal (i.e. MO), the user's suite listing page on Cylc Review.
 * Record everything! Write as much as possible down even if it seems
   irrelevant. Information can always be ignored but will be lost (even if
-  confined to memory as that is not a reliable source) if not not written down.
+  confined to memory as that is not a reliable source) if not written down.
 
 
 ### 6. By what means do we extract the information (from Q5)?

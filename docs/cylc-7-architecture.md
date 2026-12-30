@@ -11,7 +11,7 @@ Cylc is a distributed system in the sense that:
 - Each suite is managed by its own ad-hoc __suite server program__ (aka __suite
   daemon__), which
   - starts up on-demand (`cylc run SUITE`)
-  - shuts down down automatically when/if the suite runs to completion
+  - shuts down automatically when/if the suite runs to completion
   - and runs and submits jobs *as the user*
 - Inter-suite triggering is supported
   - by polling other-suite databases
@@ -51,7 +51,7 @@ The multi-suite monitoring clients `cylc scan` (CLI) and `cylc gscan` (GUI):
 - Scan your local suite run directory for __suite contact files__
   (which store the host and port number, etc.) of running suite daemons
   - (by default, for your own suites)
-- Scan ports on configured hosts, to find listening suite suite daemons
+- Scan ports on configured hosts, to find listening suite daemons
   - (optionally, or to find other users' suites)
 - Then they query the REST API of discovered suites for identity and status info
 

@@ -69,7 +69,7 @@ Problems:
 | `expired`     | (unchanged) waited too long, do not bother to submit    |
 
 Notes:
-- removed the `runahead` and `queued` status, but absorbing them into into
+- removed the `runahead` and `queued` status, but absorbing them into
   `waiting`, which now means waiting on all prerequisites: task dependencies,
   clock and xtriggers, internal queues, runahead release, etc.
 - removed the `held` state
@@ -138,7 +138,7 @@ User Guide
 
 UI
 - need a new `preparing` task icon
-- new new "held", "queued", and "runahead" badges/icons 
+- new "held", "queued", and "runahead" badges/icons 
   - graph view: represent as dependencies (like xtriggers in cylc 7 GUI)
     (diagram: https://github.com/cylc/cylc-admin/pull/47#issuecomment-531849902)
   - other views: represent as badges on top of the task state icon

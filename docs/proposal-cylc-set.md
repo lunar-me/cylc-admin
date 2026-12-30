@@ -4,7 +4,7 @@
 
 Users need to be able to intervene and affect the progression of workflows.
 
-Currently we only have only `cylc trigger` and `cylc set-ouputs` which don't
+Currently we only have `cylc trigger` and `cylc set-ouputs` which don't
 cover all requirements. (And note the latter command does not actually set task
 outputs: it just spawns downstream children with the corresponding
 prerequisites set, *as if* the outputs had been completed).

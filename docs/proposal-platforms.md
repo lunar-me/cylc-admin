@@ -385,7 +385,7 @@ suite-run functionality:
        platform. For example you could have a case where HPC login nodes can use
        a different method compared with the nodes where jobs are run. This
        implies comms method needs to go back to being specified in the job
-       rather rather than in the contact file.
+       rather than in the contact file.
      * If we ever find a need to define other settings per install target we
        should introduce a new `install target` section and move the
        `[symlink dirs]` section.
